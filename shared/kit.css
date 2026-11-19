@@ -162,3 +162,14 @@ details.fold .fold-body .learn, details.fold .fold-body .solution { border-radiu
 .dfc .lo { text-wrap: balance; }
 @media (max-width: 380px) { .dfc .lo { font-size: 13px; } }
 @media print { details.fold::details-content { content-visibility: visible; display: block; } .topcards, .tabs, .coach, .topbar { display: none !important; } }
+
+/* ---- "after your appointment" block for pages that do not name the rep ---- */
+.rep { position: relative; overflow: hidden; margin: 0; padding: 26px 20px 22px; border-radius: 18px; background: linear-gradient(160deg, var(--k-dark2), var(--k-dark)); color: #fff; text-align: center; box-shadow: 0 10px 24px rgba(15,23,36,.22); }
+.rep::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 5px; background: var(--k-gold); }
+.rep .k { margin: 0 0 8px; font: 800 12.5px/1.3 var(--k-font); letter-spacing: .14em; text-transform: uppercase; color: var(--k-accl); text-wrap: balance; }
+.rep h2 { margin: 0 0 12px; padding: 0; border: 0; font: 800 clamp(21px, 6vw, 25px)/1.22 var(--k-font); color: var(--k-gold); text-wrap: balance; }
+.rep .b { margin: 0 0 16px; font: 500 16px/1.55 var(--k-body); color: #EAF0F6; text-wrap: pretty; }
+.rep .num { display: inline-block; padding: 6px 12px; font: 800 clamp(30px, 9vw, 40px)/1.1 var(--k-font); letter-spacing: .01em; color: #fff; text-decoration: none; }
+.rep .role { margin: 2px 0 16px; font: 700 15px/1.3 var(--k-font); color: #C9D3DB; }
+.rep .kbtn { max-width: 420px; margin: 0 auto; }
+@media print { .rep { display: none !important; } }
