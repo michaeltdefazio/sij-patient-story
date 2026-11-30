@@ -173,3 +173,10 @@ details.fold .fold-body .learn, details.fold .fold-body .solution { border-radiu
 .rep .role { margin: 2px 0 16px; font: 700 15px/1.3 var(--k-font); color: #C9D3DB; }
 .rep .kbtn { max-width: 420px; margin: 0 auto; }
 @media print { .rep { display: none !important; } }
+
+/* ---- text contrast (WCAG AA): darker teal and orange for small text on light backgrounds, navy text on the teal footer ---- */
+body h3, body ol.chap b, body .next .label, body .edu-list dt, body ul.expect b, body .toast { color: #00757A; }
+body .solution h3, body .doc h3, body .imp h3, body .ask-mike h3, body .player h3, body .focus-note h3, body .rep h3 { color: var(--teal-on-navy, #4FD3D6); }
+body .bl { color: #9A5A00; }
+body .res .src, body .post .k, body .rs-way.post .k, body .rs-way .k.post { color: #00757A; }
+body footer, body footer a { color: var(--navy); }
