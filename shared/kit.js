@@ -39,6 +39,26 @@
     catch (x) { say(data.url); }
   });
 
+  /* screen choice: phone layout or computer layout, remembered on this device (the computer layout needs a wide screen) */
+  function getView() { var v = null; try { v = localStorage.getItem('kit-view'); } catch (e) {} return v === 'phone' || v === 'computer' ? v : null; }
+  function autoView() { return window.matchMedia && window.matchMedia('(min-width: 1100px)').matches ? 'computer' : 'phone'; }
+  function syncView() {
+    var cur = getView() || autoView();
+    [].forEach.call(d.querySelectorAll('[data-setview]'), function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-setview') === cur ? 'true' : 'false'); });
+  }
+  function setView(v) {
+    try { localStorage.setItem('kit-view', v); } catch (e) {}
+    d.documentElement.setAttribute('data-view', v);
+    syncView();
+  }
+  d.addEventListener('click', function (e) {
+    var t = e.target && e.target.closest ? e.target : null;
+    var b = t && t.closest('[data-setview]');
+    if (b) { setView(b.getAttribute('data-setview')); return; }
+    if (t && t.closest('[data-chooser] a.pw')) setView(getView() || autoView());
+  });
+  syncView();
+
   /* one-time pointer to the tab bar on the home page (once per visit when storage works) */
   var tabs = d.querySelector('.tabs');
   if (!tabs || d.body.getAttribute('data-page') !== 'home') return;
