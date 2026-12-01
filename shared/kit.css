@@ -174,6 +174,16 @@ details.fold .fold-body .learn, details.fold .fold-body .solution { border-radiu
 .rep .kbtn { max-width: 420px; margin: 0 auto; }
 @media print { .rep { display: none !important; } }
 
+/* ---- doctor background list inside the doctor card ---- */
+.dfc .cred { margin: 2px 0 0; padding: 0; border-top: 1px solid rgba(255,255,255,.16); }
+.dfc .cred > div { display: grid; grid-template-columns: 92px minmax(0, 1fr); gap: 0 12px; padding: 10px 0; border-bottom: 1px solid rgba(255,255,255,.12); }
+.dfc .cred dt { margin: 0; padding-top: 2px; font: 800 11px/1.4 var(--k-font); letter-spacing: .09em; text-transform: uppercase; color: var(--k-accl); }
+.dfc .cred dd { margin: 0; font: 600 14.5px/1.4 var(--k-body); color: #fff; text-wrap: pretty; }
+@media (max-width: 380px) {
+  .dfc .cred > div { grid-template-columns: 80px minmax(0, 1fr); gap: 0 10px; }
+  .dfc .cred dt { font-size: 10.5px; letter-spacing: .06em; }
+}
+
 /* ---- text contrast (WCAG AA): darker teal and orange for small text on light backgrounds, navy text on the teal footer ---- */
 body h3, body ol.chap b, body .next .label, body .edu-list dt, body ul.expect b, body .toast { color: #00757A; }
 body .solution h3, body .doc h3, body .imp h3, body .ask-mike h3, body .player h3, body .focus-note h3, body .rep h3 { color: var(--teal-on-navy, #4FD3D6); }
