@@ -25,6 +25,16 @@
 <script>(function(){try{var v=localStorage.getItem('kit-view');if(v==='phone'||v==='computer')document.documentElement.setAttribute('data-view',v)}catch(e){}})()</script>
 <link rel="stylesheet" href="../shared/kit.css?v=10">
 <script src="../shared/kit.js?v=4" defer></script>
+<style>
+.sv video { display: block; width: 100%; height: auto; border-radius: 14px; background: #293242; }
+.sv .sv-wide { display: none; aspect-ratio: 16 / 9; }
+.sv .sv-tall { aspect-ratio: 9 / 16; max-width: min(100%, 420px, calc(78vh * 9 / 16)); margin: 0 auto; }
+.sv + .rs-axis { margin-top: 8px; }
+@media (min-width: 1100px) {
+  html.dsk:not([data-view="phone"]) .sv .sv-wide { display: block; max-width: 780px; }
+  html.dsk:not([data-view="phone"]) .sv .sv-tall { display: none; }
+}
+</style>
 </head>
 <body>
 <div class="topbar no-print"><div class="in"><a class="brand" href="home.html">Wellspring Pain Solutions</a><a class="call-pill" href="tel:+18123760700" aria-label="Call Dr.&nbsp;Beck&rsquo;s office, 812-376-0700"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z" fill="currentColor"/></svg><span>Call <span class="num">812-376-0700</span></span></a></div></div>
@@ -42,6 +52,14 @@
       <div class="rs-stat"><span class="num">12 of 12</span><p><b>Comparisons with less stress on the bone</b> around the implants, with both SiJoin spacer sizes, than with iFuse.</p></div>
     </div>
     <p class="rs-axis">The charts and the limits of the study&nbsp;are&nbsp;below.</p>
+  </section>
+  <section aria-labelledby="vh60">
+    <h2 id="vh60">SiJoin vs iFuse in 60&nbsp;seconds</h2>
+    <div class="sv">
+      <video class="sv-wide" controls playsinline preload="none" width="1920" height="1080" poster="../shared/resources/sij-60-second-video-poster.jpg" title="SiJoin vs iFuse in 60 seconds"><source src="../shared/resources/sij-60-second-video.mp4" type="video/mp4"></video>
+      <video class="sv-tall" controls playsinline preload="none" width="1080" height="1920" poster="../shared/resources/sij-60-second-video-phone-poster.jpg" title="SiJoin vs iFuse in 60 seconds"><source src="../shared/resources/sij-60-second-video-phone.mp4" type="video/mp4"></video>
+    </div>
+    <p class="rs-axis">No sound. Tap play to&nbsp;watch.</p>
   </section>
   <section aria-labelledby="wy">
     <h2 id="wy">Two ways to reach the SI joint</h2>
