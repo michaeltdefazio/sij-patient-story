@@ -42,9 +42,16 @@ details.fold[open] > summary .pkrow, details.fold[open] > summary .libmap { disp
 .pw .ico.pk { width: 76px; height: 76px; padding: 0; overflow: hidden; border-radius: 14px; background: #fff; border: 2px solid var(--k-line); }
 .pw .ico.pk.ph { border-radius: 50%; border: 3px solid var(--k-gold); }
 
+/* ---- green Wellspring logo: top bar (on a white badge so its navy lettering shows) and practice card ---- */
+.topbar .brand .wlogo { display: inline-flex; align-items: center; padding: 5px 10px; border-radius: 10px; background: #fff; box-shadow: 0 1px 0 rgba(0,0,0,.12); }
+.topbar .brand .wlogo img { display: block; width: auto; height: 28px; }
+@media (max-width: 359px) { .topbar .brand .wlogo { padding: 4px 8px; } .topbar .brand .wlogo img { height: 23px; } }
+.pra.wide .logo img.wlogo-g { width: auto; height: 58px; max-width: 100%; margin: 4px auto; }
+
 /* ---- computer layout ---- */
 @media (min-width: 1100px) {
   html.dsk:not([data-view="phone"]) .start li.pk-on:last-child:nth-child(even) .pk { aspect-ratio: 3 / 1; }
+  html.dsk:not([data-view="phone"]) .topbar .brand .wlogo img { height: 32px; }
   html.dsk:not([data-view="phone"]) .pkrow .pt { width: 76px; height: 76px; }
   html.dsk:not([data-view="phone"]) .pkrow .pt.wide { width: 200px; }
   html.dsk:not([data-view="phone"]) .pkrow .pv { flex: 0 1 150px; }
