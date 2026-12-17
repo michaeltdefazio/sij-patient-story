@@ -57,3 +57,12 @@ details.fold[open] > summary .pkrow, details.fold[open] > summary .libmap { disp
   html.dsk:not([data-view="phone"]) .pkrow .pv { flex: 0 1 150px; }
 }
 @media print { .pkrow, .libmap, .start .pk { display: none !important; } }
+
+/* Wellspring in the News (patient home pages, Dec 17) */
+.ws-news .folds-lead { margin-bottom: 10px; }
+.ws-news .res { max-width: 760px; }
+.ws-news .res a { display: grid; grid-template-columns: 78px minmax(0, 1fr); column-gap: 16px; align-items: center; }
+.ws-news .res a > img { grid-column: 1; grid-row: 1 / span 4; align-self: center; width: 78px; height: auto; border-radius: 6px; border: 1px solid var(--k-line); background: #fff; }
+.ws-news .res a > span { grid-column: 2; }
+.ws-news .res a > .go { justify-self: start; }
+@media (max-width: 360px) { .ws-news .res a { grid-template-columns: 64px minmax(0, 1fr); column-gap: 12px; } .ws-news .res a > img { width: 64px; } }
