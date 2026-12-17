@@ -24,6 +24,7 @@
 <link rel="stylesheet" href="../shared/ws-extra.css?v=6">
 <script>(function(){try{var v=localStorage.getItem('kit-view');if(v==='phone'||v==='computer')document.documentElement.setAttribute('data-view',v)}catch(e){}})()</script>
 <link rel="stylesheet" href="../shared/kit.css?v=10">
+<link rel="stylesheet" href="../shared/ws-peek.css?v=1">
 <script src="../shared/kit.js?v=4" defer></script>
 <style>
 .sv video { display: block; width: 100%; height: auto; border-radius: 14px; background: #293242; }
@@ -37,7 +38,7 @@
 </style>
 </head>
 <body>
-<div class="topbar no-print"><div class="in"><a class="brand" href="home.html">Wellspring Pain Solutions</a><a class="call-pill" href="tel:+18123760700" aria-label="Call Dr.&nbsp;Beck&rsquo;s office, 812-376-0700"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z" fill="currentColor"/></svg><span>Call <span class="num">812-376-0700</span></span></a></div></div>
+<div class="topbar no-print" role="region" aria-label="Call the office"><div class="in"><a class="brand" href="home.html">Wellspring Pain Solutions</a><a class="call-pill" href="tel:+18123760700" aria-label="Call 812-376-0700, Dr.&nbsp;Beck&rsquo;s office"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z" fill="currentColor"/></svg><span>Call <span class="num">812-376-0700</span></span></a></div></div>
 <header class="band no-print"><div class="wrap">
   <div class="eyebrow">Dr. Jeffrey Beck</div>
   <h1><span class="cfp">SiJoin vs iFuse</span><br>What the research shows</h1>
@@ -124,8 +125,8 @@
   <section aria-labelledby="nxh">
     <h2 id="nxh">Next steps</h2>
     <ul class="rows">
-      <li><a class="row" href="visit.html"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 6.5 1.6 1.6L8.5 5"/><path d="M11.5 6.5H20"/><path d="m4 13.5 1.6 1.6 2.9-3.1"/><path d="M11.5 13.5H20"/><path d="M11.5 19H20"/></svg></span><span><b>Pre-visit form</b><small>Answer a few questions and hand the doctor a&nbsp;one-page&nbsp;summary.</small></span><svg viewBox="0 0 24 24" aria-hidden="true" class="chev"><path d="m9 5 7 7-7 7"/></svg></a></li>
-      <li><a class="row" href="recovery.html"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="6" r="2.2"/><circle cx="18" cy="18" r="2.2"/><path d="M8.2 6H15a3 3 0 0 1 0 6H9a3 3 0 0 0 0 6h6.8"/></svg></span><span><b>Recovery timeline</b><small>A general guide to what many people&nbsp;can&nbsp;expect.</small></span><svg viewBox="0 0 24 24" aria-hidden="true" class="chev"><path d="m9 5 7 7-7 7"/></svg></a></li>
+      <li><a class="row pkr" href="visit.html"><span class="ic pk"><img src="peek/visit-sq.jpg" alt="" width="240" height="240" loading="lazy" decoding="async"></span><span><b>Pre-visit form</b><small>Answer a few questions and hand the doctor a&nbsp;one-page&nbsp;summary.</small></span><svg viewBox="0 0 24 24" aria-hidden="true" class="chev"><path d="m9 5 7 7-7 7"/></svg></a></li>
+      <li><a class="row pkr" href="recovery.html"><span class="ic pk"><img src="peek/recovery-sq.jpg" alt="" width="240" height="240" loading="lazy" decoding="async"></span><span><b>Recovery timeline</b><small>A general guide to what many people&nbsp;can&nbsp;expect.</small></span><svg viewBox="0 0 24 24" aria-hidden="true" class="chev"><path d="m9 5 7 7-7 7"/></svg></a></li>
     </ul>
   </section>
   <section class="next no-print" aria-labelledby="nextlabel">
@@ -149,7 +150,7 @@
   </section>
   <p class="fine">Source: Goel VK, Kiapour A. Evaluation of Biomechanics of a Novel Sacroiliac Spacer Using a FE Model of Lumbo-Pelvis Segment. Engineering Center for Orthopaedic Research Excellence (ECORE), University of Toledo, 2014. Values are read from the study&rsquo;s charts and rounded, so treat them as approximate. SiJoin is a registered trademark of VGI Medical. iFuse is a trademark of SI-BONE, Inc. This page is general information and is not medical advice. In&nbsp;an&nbsp;emergency, call&nbsp;911.</p>
 </div></main>
-<div class="viewbar no-print" role="group" aria-label="View settings"><span class="vl">Viewing on</span><button type="button" class="vb" data-setview="phone" aria-pressed="false">Phone</button><button type="button" class="vb" data-setview="computer" aria-pressed="false">Computer</button><span class="vs" aria-hidden="true"></span><a class="vr" href="staff.html">Switch to staff view</a></div>
+<div class="viewbar no-print" role="region" aria-label="View settings"><span class="vl">Viewing on</span><button type="button" class="vb" data-setview="phone" aria-pressed="false">Phone</button><button type="button" class="vb" data-setview="computer" aria-pressed="false">Computer</button><span class="vs" aria-hidden="true"></span><a class="vr" href="staff.html">Switch to staff view</a></div>
 <footer class="no-print"><div class="wrap">
   <div>Wellspring Pain Solutions <span class="loc"><span class="dot">&middot; </span><a href="tel:+18123760700">812-376-0700</a></span></div>
   <a href="https://www.wellspringpainsolutions.com" target="_blank" rel="noopener">www.WellspringPainSolutions.com</a>

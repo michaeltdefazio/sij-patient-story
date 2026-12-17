@@ -1,0 +1,52 @@
+/* Wellspring only (Beck, Sultan, front door): picture previews of what each tab, link and folded
+   section holds, so patients and staff can see where each page and file lives before they tap.
+   Loads after kit.css. Not used by any other practice's pages. */
+
+/* ---- shared preview frame ---- */
+.pk img, .pt img, .pv img, .lg .st img { display: block; width: 100%; height: 100%; object-fit: cover; }
+
+/* ---- home: "Tap to explore" cards ---- */
+.start li.pk-on .ico { display: none; }
+.start .pk { display: block; margin: -2px -2px 6px; aspect-ratio: 3 / 2; border-radius: 10px; overflow: hidden; border: 1px solid var(--k-line); background: var(--k-soft); }
+.start li.pk-on:last-child:nth-child(even) .pk { aspect-ratio: 2 / 1; }
+.start li.pk-on:last-child:nth-child(even) .pk img { object-fit: contain; }
+.start li.feat .pk-strip { margin: 6px 0 4px; aspect-ratio: 3 / 1; border: 0; background: #fff; }
+
+/* ---- small previews in link rows (Next steps, More on this site, staff links) ---- */
+a.row.pkr { grid-template-columns: 72px 1fr 20px; }
+a.row .ic.pk { width: 72px; height: 72px; padding: 0; overflow: hidden; border-radius: 12px; background: #fff; border: 1px solid var(--k-line); }
+
+/* ---- folded sections: a peek of what is inside, shown only while closed ---- */
+details.fold > summary.pk-sum { flex-wrap: wrap; }
+details.fold > summary.pk-sum > .pkrow, details.fold > summary.pk-sum > .libmap { flex: 0 0 100%; }
+details.fold > summary .pkrow { display: flex; gap: 8px; margin-top: 2px; }
+details.fold[open] > summary .pkrow, details.fold[open] > summary .libmap { display: none; }
+.pkrow .pt { flex: none; width: 64px; height: 64px; border-radius: 10px; overflow: hidden; border: 1px solid var(--k-line); background: #fff; }
+.pkrow .pt.wide { width: 168px; }
+.pkrow .pv { position: relative; flex: 1 1 0; min-width: 0; aspect-ratio: 16 / 9; border-radius: 8px; overflow: hidden; background: var(--k-dark); }
+.pkrow .pv::after { content: ""; position: absolute; left: 50%; top: 50%; width: 0; height: 0; margin: -7px 0 0 -4px; border-style: solid; border-width: 7px 0 7px 11px; border-color: transparent transparent transparent #fff; filter: drop-shadow(0 1px 2px rgba(0,0,0,.5)); }
+
+/* ---- staff: map of the Resource library groups ---- */
+.libmap { display: grid; grid-template-columns: minmax(0, 1fr); gap: 8px; margin-top: 4px; }
+.libmap .lg { display: flex; align-items: center; gap: 12px; min-width: 0; padding: 6px 12px 6px 10px; border-radius: 12px; background: var(--k-soft); border: 1px solid var(--k-line); }
+.libmap .st { position: relative; flex: none; width: 58px; height: 52px; }
+.libmap .st img { position: absolute; top: 0; width: 38px; height: 50px; border-radius: 4px; border: 1px solid #C9D0DA; background: #fff; box-shadow: 0 2px 4px rgba(20,30,50,.18); object-fit: cover; object-position: top; }
+.libmap .st img:nth-child(1) { left: 0; z-index: 3; }
+.libmap .st img:nth-child(2) { left: 10px; top: 1px; z-index: 2; transform: rotate(4deg); }
+.libmap .st img:nth-child(3) { left: 20px; top: 2px; z-index: 1; transform: rotate(8deg); }
+.libmap .lt { min-width: 0; }
+.libmap .lt b { display: block; font: 800 15px/1.25 var(--k-font); color: var(--k-dark); }
+.libmap .lt i { display: block; margin-top: 2px; font: 600 13px/1.2 var(--k-font); font-style: normal; color: var(--k-acc-ink); }
+
+/* ---- front doors: who are you ---- */
+.pw .ico.pk { width: 76px; height: 76px; padding: 0; overflow: hidden; border-radius: 14px; background: #fff; border: 2px solid var(--k-line); }
+.pw .ico.pk.ph { border-radius: 50%; border: 3px solid var(--k-gold); }
+
+/* ---- computer layout ---- */
+@media (min-width: 1100px) {
+  html.dsk:not([data-view="phone"]) .start li.pk-on:last-child:nth-child(even) .pk { aspect-ratio: 3 / 1; }
+  html.dsk:not([data-view="phone"]) .pkrow .pt { width: 76px; height: 76px; }
+  html.dsk:not([data-view="phone"]) .pkrow .pt.wide { width: 200px; }
+  html.dsk:not([data-view="phone"]) .pkrow .pv { flex: 0 1 150px; }
+}
+@media print { .pkrow, .libmap, .start .pk { display: none !important; } }
