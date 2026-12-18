@@ -81,3 +81,5 @@ details.fold[open] > summary .pkrow, details.fold[open] > summary .libmap { disp
   .topbar .in { padding-left: 12px; padding-right: 12px; gap: 8px; }
   .topbar .call-pill { padding: 0 12px 0 10px; gap: 6px; font-size: 14px; }
 }
+/* Research page: product name heading instead of the implant count (Dec 18, matches the Biomechanics One-Pager) */
+.rs-way .cnt.nm { font-size: 24px; line-height: 1.2; letter-spacing: -.005em; margin: 2px 0 4px; }
