@@ -83,3 +83,10 @@ details.fold[open] > summary .pkrow, details.fold[open] > summary .libmap { disp
 }
 /* Research page: product name heading instead of the implant count (Dec 18, matches the Biomechanics One-Pager) */
 .rs-way .cnt.nm { font-size: 24px; line-height: 1.2; letter-spacing: -.005em; margin: 2px 0 4px; }
+/* Research cards (Dec 18): approach lines removed. A hidden copy of the badge in the titanium card keeps the two
+   headings and images level when the cards sit side by side; on phones the cards stack and it is not needed. */
+.rs-way .badge.ph { visibility: hidden; }
+@media (max-width: 699px) { .rs-way .badge.ph { display: none; } }
+/* Implant cards on 360px phones: "3D-printed titanium" needs 132px and had 127, so it broke onto a second line
+   beside the one-line "Allograft". A little less side padding keeps both labels on one line. */
+@media (max-width: 374px) { .imp-row.two .imp-card { padding-left: 2px; padding-right: 2px; } }
