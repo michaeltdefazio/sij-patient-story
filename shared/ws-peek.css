@@ -70,3 +70,14 @@ details.fold[open] > summary .pkrow, details.fold[open] > summary .libmap { disp
 /* Two SiJoin implants (Allograft and T4) on Wellspring pages, Dec 17 */
 .imp-row.two { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 440px; margin-inline: auto; }
 @media (min-width: 620px) { .imp-row.two { max-width: 520px; } }
+
+/* Research page: real study images instead of drawings (Dec 18) */
+.rs-photo { margin: 4px auto 0; max-width: 340px; }
+.rs-photo img { display: block; width: 100%; height: auto; border-radius: 12px; background: #FFFFFF; }
+.rs-photo figcaption { margin-top: 7px; font-size: 13.5px; font-weight: 600; line-height: 1.35; color: #5A6270; text-align: center; }
+
+/* Narrow phones (360-389px): keep the logo and call button inside the screen (Dec 18) */
+@media (min-width: 360px) and (max-width: 389px) {
+  .topbar .in { padding-left: 12px; padding-right: 12px; gap: 8px; }
+  .topbar .call-pill { padding: 0 12px 0 10px; gap: 6px; font-size: 14px; }
+}
