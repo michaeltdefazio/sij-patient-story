@@ -289,12 +289,12 @@
 <script src="../shared/share.js?v=2" defer></script>
 <script>(function(){try{var v=localStorage.getItem('kit-view');if(v==='phone'||v==='computer')document.documentElement.setAttribute('data-view',v)}catch(e){}})()</script>
 <link rel="stylesheet" href="../shared/kit.css?v=10">
-<link rel="stylesheet" href="../shared/ws-peek.css?v=4">
+<link rel="stylesheet" href="../shared/ws-peek.css?v=6">
 <script src="../shared/kit.js?v=4" defer></script>
 </head>
 <body data-page="home">
 <div class="topbar no-print" role="region" aria-label="Call the office"><div class="in"><a class="brand" href="home.html"><span class="wlogo"><img src="../shared/wellspring-logo-green.png" alt="Wellspring Pain Solutions" width="529" height="120" decoding="async"></span></a><a class="call-pill" href="tel:+18123760700" aria-label="Call 812-376-0700, Dr.&nbsp;Beck&rsquo;s office"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z" fill="currentColor"/></svg><span>Call <span class="num">812-376-0700</span></span></a></div></div>
-<section class="topcards no-print" aria-label="Your doctor and the practice"><div class="in">
+<section class="topcards no-print" id="meet" aria-label="Your doctor and the practice"><div class="in">
     <div class="dfc">
       <div class="r1">
         <a class="ph" href="https://wellspringpainsolutions.com/our-providers/dr-jeffrey-beck/" target="_blank" rel="noopener" aria-label="Dr.&nbsp;Jeffrey Beck on the Wellspring Pain Solutions website"><img src="photo.jpg" alt="Dr.&nbsp;Jeffrey Beck" width="100" height="100" decoding="async" fetchpriority="high"></a>
@@ -313,7 +313,6 @@
       <a class="logo" href="https://wellspringpainsolutions.com/" target="_blank" rel="noopener" aria-label="Wellspring Pain Solutions website"><img class="wlogo-g" src="../shared/wellspring-logo-green.png" alt="Wellspring Pain Solutions logo" width="529" height="120" decoding="async"></a>
       <div class="txt"><p class="k">The practice</p><p class="d">Pain care in Columbus, Bloomington and Greenwood.</p></div>
       <a class="kbtn alt" href="https://wellspringpainsolutions.com/" target="_blank" rel="noopener"><span>Visit the Wellspring website</span><span class="go"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4 10 14"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></span></a>
-      <p class="more"><a href="https://wellspringpainsolutions.com/what-to-expect-at-a-pain-management-clinic/" target="_blank" rel="noopener">What to expect at your visit</a></p>
     </div>
   </div></section>
 <header class="band"><div class="wrap">
@@ -334,7 +333,7 @@
   </section>
   <section id="tools" aria-labelledby="toolsh">
     <h2 id="toolsh" class="start-h">Tap to explore</h2>
-    <ul class="start">
+    <ul class="start" role="list">
       <li class="feat"><a href="sijoin.html"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4 7.5v9L12 21l8-4.5v-9z"/><path d="M4 7.5 12 12l8-4.5"/><path d="M12 12v9"/></svg></span><b>SiJoin implants by VGI Medical</b><small>See the implants, the SiJoin vs iFuse research and VGI&rsquo;s&nbsp;own&nbsp;pages.</small><span class="pk pk-strip"><img src="../shared/peek/sijoin-strip.jpg" alt="" width="900" height="300" loading="lazy" decoding="async"></span><span class="go">Explore SiJoin<i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></i></span></a></li>
       <li class="pk-on"><a href="recovery.html"><span class="pk"><img src="peek/recovery-card.jpg" alt="" width="600" height="400" loading="lazy" decoding="async"></span><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="6" r="2.2"/><circle cx="18" cy="18" r="2.2"/><path d="M8.2 6H15a3 3 0 0 1 0 6H9a3 3 0 0 0 0 6h6.8"/></svg></span><b>Recovery</b><small>What many people can expect&nbsp;after&nbsp;fusion.</small><span class="go">Open<i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></i></span></a></li>
       <li class="pk-on"><a href="visit.html"><span class="pk"><img src="peek/visit-card.jpg" alt="" width="600" height="400" loading="lazy" decoding="async"></span><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 6.5 1.6 1.6L8.5 5"/><path d="M11.5 6.5H20"/><path d="m4 13.5 1.6 1.6 2.9-3.1"/><path d="M11.5 13.5H20"/><path d="M11.5 19H20"/></svg></span><b>Visit form</b><small>Answer a few questions and hand the doctor a&nbsp;one-page&nbsp;summary.</small><span class="go">Open<i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></i></span></a></li>
@@ -523,7 +522,7 @@
     </div>
   </details>
   <details class="fold" id="questions">
-    <summary><span class="ft"><h2 id="qh">Get ready for your visit</h2><span class="fs">Questions to ask and what&nbsp;to&nbsp;bring</span></span><span class="fb" aria-hidden="true"></span></summary>
+    <summary><span class="ft"><h2 id="qh">Get ready for your visit</h2><span class="fs">Questions to ask, what to bring and what&nbsp;to&nbsp;expect</span></span><span class="fb" aria-hidden="true"></span></summary>
     <div class="fold-body">
     <section aria-labelledby="qh">
     <div class="learn-grid">
@@ -548,6 +547,15 @@
       </ul>
       </div>
     </div>
+    <h3 id="expect" class="exp-h">What to expect from Wellspring</h3>
+    <ul class="expect">
+      <li><svg width="22" height="22" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="#00B7BA"/><path d="M5.5 10.2 L8.6 13.2 L14.5 7.2" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b>Compassionate Care:</b> Care focused on your comfort and well-being.</span></li>
+      <li><svg width="22" height="22" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="#00B7BA"/><path d="M5.5 10.2 L8.6 13.2 L14.5 7.2" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b>Thorough Evaluation:</b> We review your history and symptoms to&nbsp;tailor&nbsp;your&nbsp;plan.</span></li>
+      <li><svg width="22" height="22" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="#00B7BA"/><path d="M5.5 10.2 L8.6 13.2 L14.5 7.2" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b>Clear Communication:</b> We explain your diagnosis and treatment options.</span></li>
+      <li><svg width="22" height="22" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="#00B7BA"/><path d="M5.5 10.2 L8.6 13.2 L14.5 7.2" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b>Collaborative Approach:</b> Your input shapes your plan and health goals.</span></li>
+      <li><svg width="22" height="22" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="#00B7BA"/><path d="M5.5 10.2 L8.6 13.2 L14.5 7.2" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b>Supportive Environment:</b> Your needs come first, every step of&nbsp;the&nbsp;way.</span></li>
+    </ul>
+    <p class="exp-link"><a href="https://wellspringpainsolutions.com/what-to-expect-at-a-pain-management-clinic/" target="_blank" rel="noopener">What to expect at your visit, on the Wellspring&nbsp;website</a></p>
     <p class="cta-row"><a class="btn call" href="visit.html">Build my list to print or send</a></p>
   </section>
     </div>
@@ -590,7 +598,7 @@
     </div>
   </details>
   <details class="fold" id="resources">
-    <summary><span class="ft"><h2 id="resh">Trusted patient resources</h2><span class="fs">Guides from Mayo Clinic, Cleveland Clinic&nbsp;and&nbsp;NIH</span></span><span class="fb" aria-hidden="true"></span></summary>
+    <summary class="pk-sum"><span class="ft"><h2 id="resh">Trusted patient resources</h2><span class="fs">4 guides from Mayo Clinic, Cleveland Clinic and&nbsp;NIH</span></span><span class="fb" aria-hidden="true"></span><span class="pkrow src4" aria-hidden="true"><span class="ps"><b>Mayo Clinic</b><i>Symptoms</i></span><span class="ps"><b>Mayo Clinic</b><i>Treatment</i></span><span class="ps"><b>Cleveland Clinic</b><i>Overview</i></span><span class="ps"><b>MedlinePlus</b><i>Aftercare</i></span></span></summary>
     <div class="fold-body">
     <section aria-labelledby="resh">
     <p class="edu-note">Plain-language guides from respected medical centers and public&nbsp;health&nbsp;sources.</p>
@@ -653,87 +661,31 @@
   </section>
     </div>
   </details>
-  <details class="fold" id="meet">
-    <summary><span class="ft"><h2 id="meeth">About Dr.&nbsp;Beck</h2><span class="fs">Training, background and approach</span></span><span class="fb" aria-hidden="true"></span></summary>
-    <div class="fold-body">
-    <section class="meet" aria-labelledby="meeth">
-    <div class="doc">
-      <img src="photo.jpg" alt="Dr. Jeffrey Beck" width="112" height="112" loading="lazy" decoding="async">
-      <div>
-        <div class="k">Physician Spotlight</div>
-        <div class="n">Dr. Jeffrey Beck</div>
-        <div class="ti">Physical Medicine &amp; Rehabilitation &middot; Wellspring Pain Solutions</div>
-        <div class="lo"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z" fill="currentColor"/></svg><span>Columbus&nbsp;&middot; Bloomington&nbsp;&middot; Greenwood</span></div>
-        <a class="pf" href="https://www.wellspringpainsolutions.com" target="_blank" rel="noopener">Visit our website</a>
-      </div>
-    </div>
-    <ul class="badges">
-        <li><span class="bl">BOARD-CERTIFIED</span><span class="bv">Physical Medicine &amp; Rehabilitation</span></li>
-        <li><span class="bl">RESIDENCY</span><span class="bv">University of Wisconsin</span></li>
-        <li><span class="bl">MEDICAL DEGREE</span><span class="bv">Indiana University, 2007</span></li>
-    </ul>
-    <div class="bio">
-    <p>Dr. Jeffrey Beck is a board-certified physical medicine and rehabilitation physician. A native of northeast Indiana, he completed both his undergraduate and graduate degrees from Indiana University with high distinction. Dr. Beck also obtained his medical degree from Indiana University in 2007 and continued his training as a physical medicine and rehabilitation resident at the University&nbsp;of&nbsp;Wisconsin.</p>
-    <p>Dr. Beck joined Wellspring Pain Solutions after spending time with Premier Healthcare and as medical director of the Mayo Clinic Health System Spine Center. His treatment philosophy focuses on improving function and reducing pain to expedite return to work and daily living by utilizing a multidisciplinary evidence-based&nbsp;approach.</p>
-    </div>
-    <details class="edu-list">
-      <summary>Education &amp; training</summary>
-      <dl>
-        <div><dt>Medical School</dt><dd>Indiana University School of&nbsp;Medicine,&nbsp;2007</dd></div>
-        <div><dt>Residency</dt><dd>University of Wisconsin</dd></div>
-        <div><dt>Board Certification</dt><dd>Physical Medicine &amp; Rehabilitation</dd></div>
-      </dl>
-    </details>
-  </section>
-    </div>
-  </details>
-  <details class="fold" id="expect">
-    <summary><span class="ft"><h2 id="exph">What to expect from Wellspring</h2><span class="fs">How the care team works&nbsp;with&nbsp;you</span></span><span class="fb" aria-hidden="true"></span></summary>
-    <div class="fold-body">
-    <section aria-labelledby="exph">
-    <ul class="expect">
-      <li><svg width="22" height="22" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="#00B7BA"/><path d="M5.5 10.2 L8.6 13.2 L14.5 7.2" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b>Compassionate Care:</b> Care focused on your comfort and well-being.</span></li>
-      <li><svg width="22" height="22" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="#00B7BA"/><path d="M5.5 10.2 L8.6 13.2 L14.5 7.2" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b>Thorough Evaluation:</b> We review your history and symptoms to&nbsp;tailor&nbsp;your&nbsp;plan.</span></li>
-      <li><svg width="22" height="22" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="#00B7BA"/><path d="M5.5 10.2 L8.6 13.2 L14.5 7.2" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b>Clear Communication:</b> We explain your diagnosis and treatment options.</span></li>
-      <li><svg width="22" height="22" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="#00B7BA"/><path d="M5.5 10.2 L8.6 13.2 L14.5 7.2" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b>Collaborative Approach:</b> Your input shapes your plan and health goals.</span></li>
-      <li><svg width="22" height="22" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="#00B7BA"/><path d="M5.5 10.2 L8.6 13.2 L14.5 7.2" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b>Supportive Environment:</b> Your needs come first, every step of&nbsp;the&nbsp;way.</span></li>
-    </ul>
-  </section>
-    </div>
-  </details>
   </div>
   
-  <section id="locations" aria-labelledby="lch">
-    <h2 id="lch">Where to find us</h2>
-    <div class="locs"><div class="lcard"><b>Columbus</b><address>2400 Northpark Dr.<br>Suite 10<br>Columbus, IN 47203</address><a href="https://www.google.com/maps/search/?api=1&amp;query=2400+Northpark+Dr.+Suite+10+Columbus+IN+47203" target="_blank" rel="noopener" aria-label="Get directions to the Columbus office">Get directions</a></div><div class="lcard"><b>Bloomington</b><address>455 S Landmark Avenue<br>Bloomington, IN 47403</address><a href="https://www.google.com/maps/search/?api=1&amp;query=455+S+Landmark+Avenue+Bloomington+IN+47403" target="_blank" rel="noopener" aria-label="Get directions to the Bloomington office">Get directions</a></div><div class="lcard"><b>Greenwood</b><address>747 E County Line Road<br>Suite J<br>Greenwood, IN 46143</address><a href="https://www.google.com/maps/search/?api=1&amp;query=747+E+County+Line+Road+Suite+J+Greenwood+IN+46143" target="_blank" rel="noopener" aria-label="Get directions to the Greenwood office">Get directions</a></div></div>
-    <p class="locs-note">Call <a href="tel:+18123760700">812-376-0700</a> to schedule or to ask which office is closest to you.</p>
-  </section>
-  <section class="next" aria-labelledby="nextlabel">
-    <div class="label" id="nextlabel">Your next step</div>
-    <div class="ask">Ask Dr. Beck whether SI joint fusion is right for you.</div>
-    <div class="phone">Call to schedule an evaluation.</div>
-    <a class="btn call" href="tel:+18123760700"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z" fill="currentColor"/></svg> Call 812-376-0700</a>
-  </section>
-  <section class="ask-mike" aria-labelledby="askq">
-    <div class="k">After your appointment with Dr.&nbsp;Beck</div>
-    <h2 id="askq" class="q">Many patients have questions following their appointment.</h2>
-    <a class="num" href="tel:+13173400342">317-340-0342</a>
-    <div class="who"><b>Mike DeFazio</b><span class="sep"> &middot; </span><span class="role">Manufacturer’s Representative</span></div>
-    <a class="em" href="mailto:Mike@Impact-Surgical.com">Mike@Impact-Surgical.com</a>
-    <p>Following your appointment, speak with Mike for a full, in-depth review of your SI joint fusion options with your family. Mike can walk you through the SiJoin implant, how the procedure works, what recovery looks like and what to expect, and connect you with a&nbsp;local&nbsp;patient.</p>
-    <div class="btns">
-      <a class="btn call" href="tel:+13173400342"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z" fill="currentColor"/></svg> Call your rep</a>
-      <a class="btn out" href="mailto:Mike@Impact-Surgical.com">Email Mike</a>
-      <a class="btn out" href="../mike-defazio-wellspring.vcf" download="Mike DeFazio.vcf"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M4 21c1-4 4.5-6 8-6s7 2 8 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg> Save Contact</a>
+  <section class="close2" aria-labelledby="closeh">
+    <h2 id="closeh">Your next step</h2>
+    <div class="c2">
+    <section class="next" id="locations" aria-labelledby="nextlabel">
+      <div class="label" id="nextlabel">Call Dr.&nbsp;Beck to schedule</div>
+      <div class="ask">Ask Dr. Beck whether SI joint fusion is right for you.</div>
+      <a class="btn call" href="tel:+18123760700"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z" fill="currentColor"/></svg> Call 812-376-0700</a>
+      <ul class="offices" aria-label="Offices"><li><b>Columbus</b><span>2400 Northpark Dr., Suite 10, Columbus, IN 47203</span><a href="https://www.google.com/maps/search/?api=1&amp;query=2400+Northpark+Dr.+Suite+10+Columbus+IN+47203" target="_blank" rel="noopener" aria-label="Get directions to the Columbus office">Get directions</a></li><li><b>Bloomington</b><span>455 S Landmark Avenue, Bloomington, IN 47403</span><a href="https://www.google.com/maps/search/?api=1&amp;query=455+S+Landmark+Avenue+Bloomington+IN+47403" target="_blank" rel="noopener" aria-label="Get directions to the Bloomington office">Get directions</a></li><li><b>Greenwood</b><span>747 E County Line Road, Suite J, Greenwood, IN 46143</span><a href="https://www.google.com/maps/search/?api=1&amp;query=747+E+County+Line+Road+Suite+J+Greenwood+IN+46143" target="_blank" rel="noopener" aria-label="Get directions to the Greenwood office">Get directions</a></li></ul>
+    </section>
+    <section class="ask-mike" aria-labelledby="askq">
+      <div class="k">Prior to scheduling</div>
+      <h2 id="askq" class="q">Call Mike with questions or to learn&nbsp;more.</h2>
+      <a class="num" href="tel:+13173400342">317-340-0342</a>
+      <div class="who"><b>Mike DeFazio</b><span class="sep"> &middot; </span><span class="role">Manufacturer’s Representative</span></div>
+      <a class="em" href="mailto:Mike@Impact-Surgical.com">Mike@Impact-Surgical.com</a>
+      <p>Speak with Mike for a full, in-depth review of your SI joint fusion options with your family. Mike can walk you through the SiJoin implant, how the procedure works, what recovery looks like and what to expect, and connect you with a&nbsp;local&nbsp;patient.</p>
+      <div class="btns">
+        <a class="btn call" href="tel:+13173400342"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z" fill="currentColor"/></svg> Call your rep</a>
+        <a class="btn out" href="mailto:Mike@Impact-Surgical.com">Email Mike</a>
+        <a class="btn out" href="../mike-defazio-wellspring.vcf" download="Mike DeFazio.vcf"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M4 21c1-4 4.5-6 8-6s7 2 8 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg> Save Contact</a>
+      </div>
+    </section>
     </div>
-  </section>
-  <section aria-labelledby="dlh">
-    <h2 id="dlh">Guides to read or share</h2>
-    <div class="dl">
-      <a href="now-offering-brochure.pdf" target="_blank" rel="noopener"><img class="th" src="now-offering-brochure-thumb.jpg" alt="" width="62" height="80" loading="lazy" decoding="async"><span><span class="t">Patient Education Brochure</span><br><span class="s">SI joint pain and fusion at Wellspring Pain&nbsp;Solutions&nbsp;(PDF)</span><br><span class="open-pill">Open PDF<i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></i></span></span></a>
-      <a href="patient-resource-guide.pdf" target="_blank" rel="noopener"><img class="th" src="patient-resource-guide-thumb.jpg" alt="" width="62" height="80" loading="lazy" decoding="async"><span><span class="t">Patient Resource Guide</span><br><span class="s">Videos, links and who to&nbsp;call&nbsp;(PDF)</span><br><span class="open-pill">Open PDF<i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></i></span></span></a>
-    </div>
-    <p class="locs-note"><a href="guides.html">See both guides, with previews and sharing</a></p>
   </section>
   <p class="fine">The education sections are summarized from the sources linked on this page: Mayo Clinic, Cleveland Clinic, NIH MedlinePlus and the published studies listed above. Summaries are condensed and may leave out details, so see each source for full information. In&nbsp;an&nbsp;emergency, call&nbsp;911.</p>
   <p class="fine">Individual results vary. Talk with your physician about the benefits and risks of any procedure. This page is for general information and is not medical advice. Links to outside sites are provided for information only and are&nbsp;not&nbsp;endorsements.</p>
